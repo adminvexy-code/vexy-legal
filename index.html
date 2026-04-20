@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Vexy — Legal</title>
+  <script>
+    // Basit dil tespiti: tarayıcı TR ise TR'ye, değilse EN'e
+    (function () {
+      var lang = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+      var target = lang.indexOf('tr') === 0 ? 'tr/privacy.html' : 'en/privacy.html';
+      window.location.replace(target);
+    })();
+  </script>
+  <style>
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#fafafa;color:#1a1a1a;margin:0;padding:40px 20px;text-align:center}
+    .brand{font-size:32px;font-weight:700;color:#3C3489;letter-spacing:-0.8px;margin-bottom:20px}
+    a{display:inline-block;margin:8px 12px;color:#7F77DD;text-decoration:none;font-weight:500;font-size:16px}
+    a:hover{text-decoration:underline}
+    .links{margin-top:24px}
+  </style>
+</head>
+<body>
+  <div class="brand">Vexy</div>
+  <p>Redirecting…</p>
+  <div class="links">
+    <a href="en/privacy.html">Privacy Policy (EN)</a>
+    <a href="en/terms.html">Terms of Service (EN)</a>
+    <br>
+    <a href="tr/privacy.html">Gizlilik Politikası (TR)</a>
+    <a href="tr/terms.html">Kullanım Koşulları (TR)</a>
+  </div>
+</body>
+</html>
